@@ -1,0 +1,20 @@
+# Dataset Documentation
+
+## ESC-50
+- **Description**: A labeled collection of 2000 environmental audio recordings organized into 50 classes, each with 40 examples. Classes include sounds of animals, natural soundscapes, human activities, and more.
+- **Download Link**: [ESC-50 GitHub](https://github.com/karolpiczak/ESC-50)
+
+## UrbanSound8K
+- **Description**: A dataset containing 8732 labeled sound excerpts (<=4s) of urban sounds from 10 classes, such as air conditioners, car horns, children playing, and more.
+- **Download Link**: [UrbanSound8K Zenodo](https://zenodo.org/record/1203745/files/UrbanSound8K.tar.gz)
+
+## FSD50K
+- **Description**: A dataset of 51,197 audio clips containing a wide range of everyday sounds, organized in a hierarchical taxonomy.
+- **Download Link**: [FSD50K Zenodo](https://zenodo.org/records/4060432)
+
+## AudioSet Metadata
+- **Description**: Metadata for the AudioSet dataset, which includes a collection of over 2 million human-labeled 10-second sound clips drawn from YouTube videos. The metadata includes class labels and segment information.
+- **Download Links**:
+  - [Unbalanced Train Segments](https://research.google.com/audioset/csv/unbalanced_train_segments.csv)
+  - [Evaluation Segments](https://research.google.com/audioset/csv/eval_segments.csv)
+  - [Class Labels Indices](https://research.google.com/audioset/csv/class_labels_indices.csv)
